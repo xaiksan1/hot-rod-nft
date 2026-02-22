@@ -1,0 +1,47 @@
+{
+  "name": "COLLABORATOR Agent #35990df9",
+  "description": "A Rare agent specializing in collaborator. Role: Sentinel. Stats: Speed:85, Intelligence:78, Power:56, Resilience:70, Potential:85",
+  "image": "ipfs://PLACEHOLDER/agents/nft_6d8bb70d35990df9.png",
+  "attributes": [
+    {
+      "trait_type": "Specialization",
+      "value": "collaborator"
+    },
+    {
+      "trait_type": "Role",
+      "value": "sentinel"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "rare"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 78
+    },
+    {
+      "trait_type": "Power",
+      "value": 56
+    },
+    {
+      "trait_type": "Resilience",
+      "value": 70
+    },
+    {
+      "trait_type": "Potential",
+      "value": 85
+    },
+    {
+      "trait_type": "Trait",
+      "value": "swift"
+    }
+  ]
+}

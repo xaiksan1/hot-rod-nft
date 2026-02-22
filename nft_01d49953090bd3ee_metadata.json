@@ -1,0 +1,55 @@
+{
+  "name": "ARCHITECT Agent #090bd3ee",
+  "description": "A Rare agent specializing in architect. Role: Architect. Stats: Speed:85, Intelligence:88, Power:56, Resilience:70, Potential:95",
+  "image": "ipfs://PLACEHOLDER/agents/nft_01d49953090bd3ee.png",
+  "attributes": [
+    {
+      "trait_type": "Specialization",
+      "value": "architect"
+    },
+    {
+      "trait_type": "Role",
+      "value": "architect"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "rare"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1
+    },
+    {
+      "trait_type": "Speed",
+      "value": 85
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    },
+    {
+      "trait_type": "Power",
+      "value": 56
+    },
+    {
+      "trait_type": "Resilience",
+      "value": 70
+    },
+    {
+      "trait_type": "Potential",
+      "value": 95
+    },
+    {
+      "trait_type": "Trait",
+      "value": "swift"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "genius"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "visionary"
+    }
+  ]
+}

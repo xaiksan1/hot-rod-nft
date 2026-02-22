@@ -1,0 +1,51 @@
+{
+  "name": "ANALYST Agent #a2877ee6",
+  "description": "A Epic agent specializing in analyst. Role: Sage. Stats: Speed:95, Intelligence:81, Power:52, Resilience:90, Potential:88",
+  "image": "ipfs://PLACEHOLDER/agents/nft_bf31cabda2877ee6.png",
+  "attributes": [
+    {
+      "trait_type": "Specialization",
+      "value": "analyst"
+    },
+    {
+      "trait_type": "Role",
+      "value": "sage"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "epic"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1
+    },
+    {
+      "trait_type": "Speed",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    },
+    {
+      "trait_type": "Power",
+      "value": 51
+    },
+    {
+      "trait_type": "Resilience",
+      "value": 90
+    },
+    {
+      "trait_type": "Potential",
+      "value": 88
+    },
+    {
+      "trait_type": "Trait",
+      "value": "swift"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "resilient"
+    }
+  ]
+}

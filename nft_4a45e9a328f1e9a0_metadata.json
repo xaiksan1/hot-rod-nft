@@ -1,0 +1,47 @@
+{
+  "name": "DEVELOPER Agent #28f1e9a0",
+  "description": "A Rare agent specializing in developer. Role: Warrior. Stats: Speed:95, Intelligence:81, Power:75, Resilience:50, Potential:90",
+  "image": "ipfs://PLACEHOLDER/agents/nft_4a45e9a328f1e9a0.png",
+  "attributes": [
+    {
+      "trait_type": "Specialization",
+      "value": "developer"
+    },
+    {
+      "trait_type": "Role",
+      "value": "warrior"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "rare"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1
+    },
+    {
+      "trait_type": "Speed",
+      "value": 95
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    },
+    {
+      "trait_type": "Power",
+      "value": 75
+    },
+    {
+      "trait_type": "Resilience",
+      "value": 50
+    },
+    {
+      "trait_type": "Potential",
+      "value": 90
+    },
+    {
+      "trait_type": "Trait",
+      "value": "swift"
+    }
+  ]
+}

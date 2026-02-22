@@ -1,0 +1,51 @@
+{
+  "name": "DEVELOPER Agent #af05ec6c",
+  "description": "A Epic agent specializing in developer. Role: Warrior. Stats: Speed:90, Intelligence:81, Power:51, Resilience:100, Potential:90",
+  "image": "ipfs://PLACEHOLDER/agents/nft_99f53b1faf05ec6c.png",
+  "attributes": [
+    {
+      "trait_type": "Specialization",
+      "value": "developer"
+    },
+    {
+      "trait_type": "Role",
+      "value": "warrior"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "epic"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 81
+    },
+    {
+      "trait_type": "Power",
+      "value": 50
+    },
+    {
+      "trait_type": "Resilience",
+      "value": 100
+    },
+    {
+      "trait_type": "Potential",
+      "value": 90
+    },
+    {
+      "trait_type": "Trait",
+      "value": "swift"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "resilient"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "agent_id": "Agent Tree of Thoughts",
+    "opensea_url": "https://opensea.io/item/ethereum/0x5e9b9e2b96e322ab1db251ad7601a2b07a92cf7a/3",
+    "price_eth": "0.15",
+    "currency": "ETH"
+  },
+  {
+    "agent_id": "Agent Graph of Thoughts",
+    "opensea_url": "https://opensea.io/item/ethereum/0x5e9b9e2b96e322ab1db251ad7601a2b07a92cf7a/1",
+    "price_eth": "0.15",
+    "currency": "ETH"
+  },
+  {
+    "agent_id": "Agent Thread of Thought",
+    "opensea_url": "https://opensea.io/item/ethereum/0x5e9b9e2b96e322ab1db251ad7601a2b07a92cf7a/2"
+    "price_eth": "0.15",
+    "currency": "ETH"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "name": "ARCHITECT Agent #41d4732b",
+  "description": "A Epic agent specializing in architect. Role: Architect. Stats: Speed:90, Intelligence:88, Power:51, Resilience:100, Potential:95",
+  "image": "ipfs://PLACEHOLDER/agents/nft_34cd265941d4732b.png",
+  "attributes": [
+    {
+      "trait_type": "Specialization",
+      "value": "architect"
+    },
+    {
+      "trait_type": "Role",
+      "value": "architect"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "epic"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90
+    },
+    {
+      "trait_type": "Intelligence",
+      "value": 87
+    },
+    {
+      "trait_type": "Power",
+      "value": 50
+    },
+    {
+      "trait_type": "Resilience",
+      "value": 100
+    },
+    {
+      "trait_type": "Potential",
+      "value": 95
+    },
+    {
+      "trait_type": "Trait",
+      "value": "swift"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "genius"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "resilient"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "visionary"
+    }
+  ]
+}
